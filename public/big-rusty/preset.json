@@ -1,0 +1,4730 @@
+{
+  "meta": {
+    "name": "Big Rusty Drums",
+    "license": "CC0-1.0",
+    "source": "https://github.com/sfzinstruments/karoryfer.big-rusty-drums"
+  },
+  "samples": {
+    "baseUrl": ".",
+    "formats": [
+      "ogg"
+    ]
+  },
+  "groups": [
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        0,
+        9
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v1-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.0709,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v1-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.0709,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v1-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.0709,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        10,
+        36
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v2-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v2-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v2-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        37,
+        54
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v3-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v3-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v3-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        55,
+        83
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v4-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6535,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v4-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6535,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v4-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6535,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        84,
+        100
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v5-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v5-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v5-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        36,
+        36
+      ],
+      "velRange": [
+        101,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/kick-v6-t1",
+          "pitch": 36,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v6-t2",
+          "pitch": 36,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        },
+        {
+          "sample": "samples/kick-v6-t3",
+          "pitch": 36,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 1,
+          "offBy": 1
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        0,
+        13
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v1-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v1-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v1-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        14,
+        38
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v2-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v2-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v2-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        39,
+        64
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v3-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v3-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v3-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        65,
+        76
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v4-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v4-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v4-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        77,
+        101
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v5-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v5-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v5-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        38,
+        38
+      ],
+      "velRange": [
+        102,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/snare-v6-t1",
+          "pitch": 38,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v6-t2",
+          "pitch": 38,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/snare-v6-t3",
+          "pitch": 38,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        0,
+        15
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v1-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v1-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v1-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        16,
+        31
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v2-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v2-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v2-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        32,
+        63
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v3-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v3-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v3-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        64,
+        79
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v4-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v4-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v4-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        80,
+        111
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v5-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v5-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v5-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        42,
+        42
+      ],
+      "velRange": [
+        112,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihat-v6-t1",
+          "pitch": 42,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v6-t2",
+          "pitch": 42,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        },
+        {
+          "sample": "samples/hihat-v6-t3",
+          "pitch": 42,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9001,
+          "offBy": 9002
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        0,
+        21
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v1-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v1-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v1-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        22,
+        42
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v2-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v2-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v2-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        43,
+        63
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v3-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v3-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v3-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        64,
+        85
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v4-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v4-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v4-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        86,
+        106
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v5-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v5-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v5-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        46,
+        46
+      ],
+      "velRange": [
+        107,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/hihatOpen-v6-t1",
+          "pitch": 46,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v6-t2",
+          "pitch": 46,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        },
+        {
+          "sample": "samples/hihatOpen-v6-t3",
+          "pitch": 46,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.4,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 9002,
+          "offBy": 9002,
+          "chokeFade": 0.08
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        49,
+        49
+      ],
+      "velRange": [
+        0,
+        25
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/crash-v1-t1",
+          "pitch": 49,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1969,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v1-t2",
+          "pitch": 49,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1969,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v1-t3",
+          "pitch": 49,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1969,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        49,
+        49
+      ],
+      "velRange": [
+        26,
+        51
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/crash-v2-t1",
+          "pitch": 49,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4016,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v2-t2",
+          "pitch": 49,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4016,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v2-t3",
+          "pitch": 49,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4016,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        49,
+        49
+      ],
+      "velRange": [
+        52,
+        76
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/crash-v3-t1",
+          "pitch": 49,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v3-t2",
+          "pitch": 49,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v3-t3",
+          "pitch": 49,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        49,
+        49
+      ],
+      "velRange": [
+        77,
+        101
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/crash-v4-t1",
+          "pitch": 49,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v4-t2",
+          "pitch": 49,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v4-t3",
+          "pitch": 49,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        49,
+        49
+      ],
+      "velRange": [
+        102,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/crash-v5-t1",
+          "pitch": 49,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v5-t2",
+          "pitch": 49,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        },
+        {
+          "sample": "samples/crash-v5-t3",
+          "pitch": 49,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 60
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        0,
+        13
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v1-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v1-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v1-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1024,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        14,
+        38
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v2-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v2-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v2-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2992,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        39,
+        64
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v3-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v3-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v3-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5039,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        65,
+        76
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v4-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v4-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v4-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.5984,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        77,
+        101
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v5-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v5-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v5-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7953,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        51,
+        51
+      ],
+      "velRange": [
+        102,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/ride-v6-t1",
+          "pitch": 51,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v6-t2",
+          "pitch": 51,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        },
+        {
+          "sample": "samples/ride-v6-t3",
+          "pitch": 51,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "group": 40
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        0,
+        21
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v1-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v1-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v1-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1654,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        22,
+        42
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v2-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v2-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v2-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.3307,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        43,
+        63
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v3-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v3-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v3-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        64,
+        85
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v4-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v4-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v4-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.6693,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        86,
+        106
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v5-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v5-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v5-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8346,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        50,
+        50
+      ],
+      "velRange": [
+        107,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomHigh-v6-t1",
+          "pitch": 50,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v6-t2",
+          "pitch": 50,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomHigh-v6-t3",
+          "pitch": 50,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        0,
+        18
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v1-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1417,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v1-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1417,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v1-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1417,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        19,
+        36
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v2-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v2-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v2-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2835,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        37,
+        54
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v3-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v3-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v3-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4252,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        55,
+        91
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v4-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7165,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v4-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7165,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v4-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.7165,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        92,
+        109
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v5-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8583,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v5-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8583,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v5-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.8583,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        47,
+        47
+      ],
+      "velRange": [
+        110,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomMid-v6-t1",
+          "pitch": 47,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v6-t2",
+          "pitch": 47,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomMid-v6-t3",
+          "pitch": 47,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        0,
+        15
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v1-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v1-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v1-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.1181,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        16,
+        31
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v2-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v2-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v2-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.2441,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        32,
+        63
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v3-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v3-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v3-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.4961,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        64,
+        79
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v4-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v4-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v4-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.622,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        80,
+        111
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v5-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v5-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v5-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              0.874,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        45,
+        45
+      ],
+      "velRange": [
+        112,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/tomLow-v6-t1",
+          "pitch": 45,
+          "seqPosition": 1,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v6-t2",
+          "pitch": 45,
+          "seqPosition": 2,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/tomLow-v6-t3",
+          "pitch": 45,
+          "seqPosition": 3,
+          "volume": 8,
+          "ampRelease": 0.01,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.0079,
+              0.4
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
