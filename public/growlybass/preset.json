@@ -14,6 +14,192 @@
     {
       "keyRange": [
         0,
+        26
+      ],
+      "velRange": [
+        0,
+        95
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/db1-v1-t1",
+          "pitch": 25,
+          "seqPosition": 1,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.748,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/db1-v1-t2",
+          "pitch": 25,
+          "seqPosition": 2,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.748,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/db1-v1-t3",
+          "pitch": 25,
+          "seqPosition": 3,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.748,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        0,
+        26
+      ],
+      "velRange": [
+        96,
+        120
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/db1-v2-t1",
+          "pitch": 25,
+          "seqPosition": 1,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.9449,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/db1-v2-t2",
+          "pitch": 25,
+          "seqPosition": 2,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.9449,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "sample": "samples/db1-v2-t3",
+          "pitch": 25,
+          "seqPosition": 3,
+          "volume": 6,
+          "ampRelease": 0.3,
+          "ampVelCurve": [
+            [
+              0,
+              0
+            ],
+            [
+              0.9449,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        0,
+        26
+      ],
+      "velRange": [
+        121,
+        127
+      ],
+      "seqLength": 3,
+      "regions": [
+        {
+          "sample": "samples/db1-v3-t1",
+          "pitch": 25,
+          "seqPosition": 1,
+          "volume": 6,
+          "ampRelease": 0.3
+        },
+        {
+          "sample": "samples/db1-v3-t2",
+          "pitch": 25,
+          "seqPosition": 2,
+          "volume": 6,
+          "ampRelease": 0.3
+        },
+        {
+          "sample": "samples/db1-v3-t3",
+          "pitch": 25,
+          "seqPosition": 3,
+          "volume": 6,
+          "ampRelease": 0.3
+        }
+      ]
+    },
+    {
+      "keyRange": [
+        27,
         29
       ],
       "velRange": [
@@ -89,7 +275,7 @@
     },
     {
       "keyRange": [
-        0,
+        27,
         29
       ],
       "velRange": [
@@ -165,7 +351,7 @@
     },
     {
       "keyRange": [
-        0,
+        27,
         29
       ],
       "velRange": [
